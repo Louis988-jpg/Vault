@@ -1,0 +1,52 @@
+{
+  "file": "pakchunk9998-WindowsClient_P.pak",
+  "size": 4249392119,
+  "sha256": "e116f56fef36a087ac10c33d791815f27e3967db2d32d0dc80c7bfbbdce15346",
+  "parts": [
+    {
+      "url": "https://github.com/Louis988-jpg/Vault/releases/download/paks/pakchunk9998-WindowsClient_P.pak.001",
+      "size": 500000000,
+      "sha256": "d3ed500f1a687914aca273a83de3de08549defbe6de993eb76811dd3d4c12ff5"
+    },
+    {
+      "url": "https://github.com/Louis988-jpg/Vault/releases/download/paks/pakchunk9998-WindowsClient_P.pak.002",
+      "size": 500000000,
+      "sha256": "9a2d1425bc1d24f1a51cf42e4899880ad343d7f1e61d3621ccf910a56acbb7b7"
+    },
+    {
+      "url": "https://github.com/Louis988-jpg/Vault/releases/download/paks/pakchunk9998-WindowsClient_P.pak.003",
+      "size": 500000000,
+      "sha256": "1bfb7676355382560aec8c22cdd1790a8a05e57ed83f271e4bb841545a6d2390"
+    },
+    {
+      "url": "https://github.com/Louis988-jpg/Vault/releases/download/paks/pakchunk9998-WindowsClient_P.pak.004",
+      "size": 500000000,
+      "sha256": "f05fb3821997e12d4d1a0bb971e14f702cf0389213d8c19a07517d292b37117e"
+    },
+    {
+      "url": "https://github.com/Louis988-jpg/Vault/releases/download/paks/pakchunk9998-WindowsClient_P.pak.005",
+      "size": 500000000,
+      "sha256": "51ca7bc87d4671a43239ddeaf1efd1a5455e42db9dc7273b67ba66ed9637434e"
+    },
+    {
+      "url": "https://github.com/Louis988-jpg/Vault/releases/download/paks/pakchunk9998-WindowsClient_P.pak.006",
+      "size": 500000000,
+      "sha256": "1c8bcb62a8dc2585f53557223ede5310cbbb416b05cef24145b678505d08f8ac"
+    },
+    {
+      "url": "https://github.com/Louis988-jpg/Vault/releases/download/paks/pakchunk9998-WindowsClient_P.pak.007",
+      "size": 500000000,
+      "sha256": "d4ce3b8fddda5670d7610de014e658a3004802a3f4b64ed053b880a6f6930ce1"
+    },
+    {
+      "url": "https://github.com/Louis988-jpg/Vault/releases/download/paks/pakchunk9998-WindowsClient_P.pak.008",
+      "size": 500000000,
+      "sha256": "9035175e2ea57de3fcc03a2c1bb21a33339d10d7739e45147992db12017595b6"
+    },
+    {
+      "url": "https://github.com/Louis988-jpg/Vault/releases/download/paks/pakchunk9998-WindowsClient_P.pak.009",
+      "size": 249392119,
+      "sha256": "e68d2f77f22469c0ef0bf5bcce682532f5f568e127f994a16eef348b51048b8a"
+    }
+  ]
+}
